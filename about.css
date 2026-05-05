@@ -1,0 +1,163 @@
+:root {
+  --primary-color: #d0f01b;
+  --gray: #f2f2f2;
+  --text-color: #090908;
+  --dark-gray: #4e4e50;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+header {
+  background: var(--gray);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+#nav-item-container {
+  display: flex;
+  gap: 50px;
+}
+
+#logo {
+  font-weight: bold;
+  font-size: 2rem;
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+#bag {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+#eyecatcher {
+  padding: 40px 0;
+  display: flex;
+  width: 80%;
+  margin: auto;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#right-eyecatcher {
+  width: 50%;
+}
+
+#left-eyecatcher {
+  width: 40%;
+}
+
+h1 {
+  font-size: 7rem;
+  max-width: 10ch;
+  line-height: 1.1;
+  font-weight: 400;
+  font-family: "Anton", sans-serif;
+}
+
+#info-text {
+  font-size: 0.9rem;
+  color: rgba(0, 0, 0, 0.7);
+  max-width: 40ch;
+  margin: 20px 0;
+}
+
+#shop-btn {
+  color: var(--primary-color);
+  padding: 15px 30px;
+  background: var(--text-color);
+  border-radius: 7px;
+  border: 0;
+  cursor: pointer;
+}
+
+#mission {
+  padding: 80px;
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+#mission-text {
+  width: 40%;
+}
+
+#mission h2 {
+  font-size: 1rem;
+}
+
+#mission h3 {
+  font-size: 2rem;
+  margin: 20px 0;
+  line-height: 1.1;
+}
+
+#mission-img {
+  width: 50%;
+}
+
+#mission-info {
+  color: var(--dark-gray);
+  max-width: 40ch;
+}
+
+#icons-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.icon-img {
+  width: 30px;
+  height: 30px;
+}
+
+.card-heading {
+  font-weight: bold;
+  margin: 13px 0;
+}
+
+.card-text {
+  color: var(--dark-gray);
+  max-width: 20ch;
+}
+
+footer {
+  margin: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+footer img {
+  width: 20px;
+  height: 20px;
+}
